@@ -1,0 +1,13 @@
+.env
+.token_cache.bin
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+.DS_Store
+shah-cli-report-*.pdf

@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" version="21.0.0" type="device">
+  <diagram name="shah-cli Architecture" id="shah-cli-arch">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  BACKGROUND GROUP RECTANGLES                               -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <!-- CLI group background -->
+        <mxCell id="bg-cli" value="CLI Layer — typer" style="text;html=1;align=left;verticalAlign=top;fontSize=10;fontStyle=1;fontColor=#1e3a5f;strokeColor=#1e3a5f;fillColor=#dce8ff;rounded=1;arcSize=4;opacity=40;" vertex="1" parent="1">
+          <mxGeometry x="50" y="150" width="1100" height="75" as="geometry" />
+        </mxCell>
+
+        <!-- Classifiers group background -->
+        <mxCell id="bg-classifiers" value="classifiers/" style="text;html=1;align=left;verticalAlign=top;fontSize=10;fontStyle=1;fontColor=#1b5e20;strokeColor=#388e3c;fillColor=#e8f5e9;rounded=1;arcSize=4;opacity=40;" vertex="1" parent="1">
+          <mxGeometry x="290" y="375" width="1040" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Extractors group background -->
+        <mxCell id="bg-extractors" value="extractors/" style="text;html=1;align=left;verticalAlign=top;fontSize=10;fontStyle=1;fontColor=#004d40;strokeColor=#00796b;fillColor=#e0f2f1;rounded=1;arcSize=4;opacity=40;" vertex="1" parent="1">
+          <mxGeometry x="290" y="475" width="660" height="75" as="geometry" />
+        </mxCell>
+
+        <!-- Storage group background -->
+        <mxCell id="bg-storage" value="storage/" style="text;html=1;align=left;verticalAlign=top;fontSize=10;fontStyle=1;fontColor=#5d4037;strokeColor=#795548;fillColor=#efebe9;rounded=1;arcSize=4;opacity=40;" vertex="1" parent="1">
+          <mxGeometry x="50" y="610" width="1440" height="95" as="geometry" />
+        </mxCell>
+
+        <!-- Reports group background -->
+        <mxCell id="bg-reports" value="reports/" style="text;html=1;align=left;verticalAlign=top;fontSize=10;fontStyle=1;fontColor=#4a148c;strokeColor=#7b1fa2;fillColor=#f3e5f5;rounded=1;arcSize=4;opacity=40;" vertex="1" parent="1">
+          <mxGeometry x="50" y="760" width="870" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  EXTERNAL SERVICES                                         -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="ext-imap" value="Yahoo Mail&#xa;IMAP / SSL :993&#xa;owais.ahmed59@yahoo.com" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#f5f5f5;strokeColor=#555555;fontColor=#333333;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="20" width="200" height="85" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ext-ollama" value="Ollama  localhost:11434&#xa;LLM: qwen3:8b&#xa;Embed: nomic-embed-text" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#dae8fc;strokeColor=#2196f3;fontColor=#0d47a1;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1620" y="20" width="230" height="85" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  CLI COMMANDS                                              -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="cmd-sync" value="sync&#xa;--days N" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#0d2240;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="70" y="170" width="110" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="cmd-classify" value="classify" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#0d2240;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="200" y="170" width="110" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="cmd-report" value="report" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#0d2240;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="330" y="170" width="100" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="cmd-actionable" value="actionable" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#0d2240;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="448" y="170" width="110" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="cmd-invites" value="invites" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#0d2240;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="576" y="170" width="100" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="cmd-summary" value="summary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#0d2240;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="694" y="170" width="100" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="cmd-find" value="find &lt;query&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#0d2240;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="812" y="170" width="110" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="cmd-export" value="export&#xa;--out DIR" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#0d2240;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="940" y="170" width="110" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  WORKFLOWS                                                 -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="wf-sync" value="Sync Workflow&#xa;Fetch → Deduplicate → Store" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1565c0;fontColor=#ffffff;strokeColor=#0d47a1;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="70" y="280" width="210" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="wf-classify" value="Classify Workflow&#xa;Clean → Extract → Rules → AI → Rank → Persist" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1565c0;fontColor=#ffffff;strokeColor=#0d47a1;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="280" width="310" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="wf-search" value="Semantic Search Workflow&#xa;Embed Query → Cosine Similarity → Rank" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1565c0;fontColor=#ffffff;strokeColor=#0d47a1;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="280" width="290" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  CONNECTORS                                                -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="imap-connector" value="IMAP Connector&#xa;imaplib.IMAP4_SSL&#xa;RFC 2047 header decode&#xa;MIME multipart parsing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#757575;fontStyle=0;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="70" y="385" width="190" height="75" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  CLASSIFIERS                                               -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="html-cleaner" value="HTML Cleaner&#xa;BeautifulSoup4 / lxml&#xa;strips tags, sigs, pixels&#xa;truncates @ 2000 chars" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#388e3c;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="305" y="385" width="165" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rule-engine" value="Rule Engine&#xa;keyword patterns&#xa;confidence threshold=25&#xa;subject × 2 weight" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#388e3c;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="488" y="385" width="155" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ollama-clf" value="Ollama Classifier&#xa;qwen3:8b&#xa;format=json, think=False&#xa;temp=0.1, max_tokens=300" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#388e3c;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="661" y="385" width="165" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pydantic-val" value="Pydantic Validator&#xa;OllamaResponse model&#xa;importance clamp 1–4&#xa;category coerce" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#388e3c;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="844" y="385" width="155" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ranking-engine" value="Ranking Engine&#xa;score = cat + importance&#xa;+ actions + urgency&#xa;rank: urgent/high/med/low" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe0b2;strokeColor=#e65100;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1017" y="385" width="160" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  EXTRACTORS                                                -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="url-extractor" value="URL Extractor&#xa;regex: Jira / GitHub / Zoom&#xa;Confluence / Teams / PRs&#xa;noise domain filter" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b2dfdb;strokeColor=#00796b;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="305" y="485" width="175" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="action-extractor" value="Action Extractor&#xa;regex patterns → labels&#xa;dedup, cap = 10&#xa;Jira keys, bare URLs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b2dfdb;strokeColor=#00796b;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="498" y="485" width="175" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Embedding Generator sits right, accessible from both Classify & Search -->
+        <mxCell id="embed-gen" value="Embedding Generator&#xa;nomic-embed-text&#xa;POST /api/embeddings&#xa;→ float[] stored as JSON" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b2dfdb;strokeColor=#00796b;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="390" width="195" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  STORAGE                                                   -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="sqlite" value="SQLite  (SQLModel)&#xa;EmailRecord | ClassificationRecord" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#fff9c4;strokeColor=#f9a825;fontColor=#333333;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="350" y="630" width="250" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="vector-store" value="Vector Store  (SQLite)&#xa;EmbeddingRecord — email_id + JSON blob" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#f3e5f5;strokeColor=#8e24aa;fontColor=#333333;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="630" width="280" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- .env / settings -->
+        <mxCell id="settings" value="config/settings.py&#xa;pydantic-settings&#xa;reads .env" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#fffde7;strokeColor=#f57f17;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1490" y="635" width="150" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  REPORTS                                                   -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="report-gen" value="Report Generator&#xa;Rich: Table / Panel / Columns&#xa;report | actionable | invites&#xa;summary | find" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1bee7;strokeColor=#7b1fa2;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="65" y="775" width="195" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pdf-gen" value="PDF Generator&#xa;fpdf2 — landscape A4&#xa;cover + 3 tables + detail&#xa;_fit() width-aware text" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1bee7;strokeColor=#7b1fa2;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="278" y="775" width="195" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="terminal-out" value="Terminal&#xa;(Rich Console)" style="shape=display;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#555555;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="500" y="780" width="140" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pdf-file" value="shah-cli-report-&#xa;YYYY-MM-DD-HHMMSS-UUID8.pdf" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#f5f5f5;strokeColor=#555555;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="670" y="773" width="200" height="62" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  EDGES — SYNC PIPELINE  (steel blue)                      -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="e-sync-wf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#1565c0;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" source="cmd-sync" target="wf-sync" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-wf-imap" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#1565c0;strokeWidth=1.5;" edge="1" source="wf-sync" target="imap-connector" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-imap-yahoo" value="SSL / RFC822" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#555555;strokeWidth=1.5;endArrow=block;endFill=1;startArrow=block;startFill=1;" edge="1" source="imap-connector" target="ext-imap" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-imap-sqlite" value="EmailRecord" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#1565c0;strokeWidth=1.5;" edge="1" source="imap-connector" target="sqlite" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  EDGES — CLASSIFY PIPELINE  (green)                       -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="e-cmd-classify-wf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2e7d32;strokeWidth=1.5;" edge="1" source="cmd-classify" target="wf-classify" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-sqlite-wf" value="unclassified&#xa;emails" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2e7d32;strokeWidth=1.5;exitX=0.3;exitY=0;exitDx=0;exitDy=0;" edge="1" source="sqlite" target="wf-classify" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-wf-html" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2e7d32;strokeWidth=1.5;" edge="1" source="wf-classify" target="html-cleaner" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-html-rule" value="clean text" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2e7d32;strokeWidth=1.5;fontSize=8;" edge="1" source="html-cleaner" target="rule-engine" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-rule-ollama" value="below threshold" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2e7d32;strokeWidth=1.5;fontSize=8;" edge="1" source="rule-engine" target="ollama-clf" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-ollama-pydantic" value="raw JSON" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2e7d32;strokeWidth=1.5;fontSize=8;" edge="1" source="ollama-clf" target="pydantic-val" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-pydantic-ranking" value="validated" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#e65100;strokeWidth=1.5;fontSize=8;" edge="1" source="pydantic-val" target="ranking-engine" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-ranking-sqlite" value="ClassificationRecord" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#e65100;strokeWidth=1.5;fontSize=8;" edge="1" source="ranking-engine" target="sqlite" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Ollama LLM call (bidirectional) -->
+        <mxCell id="e-clf-ollama" value="POST /api/chat&#xa;prompt → JSON" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2196f3;strokeWidth=2;startArrow=block;startFill=1;endArrow=block;endFill=1;fontSize=8;" edge="1" source="ollama-clf" target="ext-ollama" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  EDGES — EXTRACTORS PIPELINE                               -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="e-html-url" value="clean text" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#00796b;strokeWidth=1.5;fontSize=8;" edge="1" source="html-cleaner" target="url-extractor" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-url-action" value="raw URLs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#00796b;strokeWidth=1.5;fontSize=8;" edge="1" source="url-extractor" target="action-extractor" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Action extractor results feed back into classify workflow (merged into Ollama output) -->
+        <mxCell id="e-action-clf" value="action labels" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#00796b;strokeWidth=1.5;dashed=1;fontSize=8;" edge="1" source="action-extractor" target="pydantic-val" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  EDGES — EMBEDDINGS PIPELINE  (purple)                    -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <!-- HTML Cleaner → Embed Gen (during classify) -->
+        <mxCell id="e-html-embed" value="clean text&#xa;(classify)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#8e24aa;strokeWidth=1.5;fontSize=8;" edge="1" source="html-cleaner" target="embed-gen" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Embed Gen ↔ Ollama -->
+        <mxCell id="e-embed-ollama" value="POST /api/embeddings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#8e24aa;strokeWidth=2;startArrow=block;startFill=1;endArrow=block;endFill=1;fontSize=8;" edge="1" source="embed-gen" target="ext-ollama" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Embed Gen → Vector Store -->
+        <mxCell id="e-embed-vector" value="float[] vector" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#8e24aa;strokeWidth=1.5;fontSize=8;" edge="1" source="embed-gen" target="vector-store" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  EDGES — SEARCH PIPELINE  (indigo)                        -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="e-cmd-find-search" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#283593;strokeWidth=1.5;" edge="1" source="cmd-find" target="wf-search" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-search-embed" value="query text" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#283593;strokeWidth=1.5;fontSize=8;" edge="1" source="wf-search" target="embed-gen" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-vector-search" value="stored vectors" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#283593;strokeWidth=1.5;fontSize=8;" edge="1" source="vector-store" target="wf-search" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-search-report" value="top-k results" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#283593;strokeWidth=1.5;fontSize=8;" edge="1" source="wf-search" target="report-gen" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  EDGES — REPORT PIPELINE  (purple)                        -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="e-cmd-report-rg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#7b1fa2;strokeWidth=1.5;" edge="1" source="cmd-report" target="report-gen" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-cmd-act-rg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#7b1fa2;strokeWidth=1.5;" edge="1" source="cmd-actionable" target="report-gen" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-cmd-inv-rg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#7b1fa2;strokeWidth=1.5;" edge="1" source="cmd-invites" target="report-gen" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-cmd-sum-rg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#7b1fa2;strokeWidth=1.5;" edge="1" source="cmd-summary" target="report-gen" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-sqlite-rg" value="classified + ranked" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#7b1fa2;strokeWidth=1.5;fontSize=8;" edge="1" source="sqlite" target="report-gen" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-rg-terminal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#7b1fa2;strokeWidth=1.5;" edge="1" source="report-gen" target="terminal-out" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  EDGES — EXPORT / PDF PIPELINE                            -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="e-cmd-export-pdf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#6a1b9a;strokeWidth=1.5;" edge="1" source="cmd-export" target="pdf-gen" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-sqlite-pdf" value="all classified" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#6a1b9a;strokeWidth=1.5;fontSize=8;" edge="1" source="sqlite" target="pdf-gen" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-pdf-file" value="shah-cli-report-*.pdf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#6a1b9a;strokeWidth=1.5;fontSize=8;" edge="1" source="pdf-gen" target="pdf-file" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!--  LEGEND                                                    -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+
+        <mxCell id="legend-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#cccccc;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1620" y="200" width="230" height="200" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legend-title" value="Legend" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1620" y="205" width="230" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="leg1" value="" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#1565c0;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry x="1635" y="240" width="50" height="10" as="geometry"><Array as="points"><mxPoint x="1685" y="240"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="leg1-lbl" value="Sync pipeline" style="text;html=1;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1695" y="233" width="140" height="16" as="geometry" />
+        </mxCell>
+
+        <mxCell id="leg2" value="" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#2e7d32;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry x="1635" y="262" width="50" height="10" as="geometry"><Array as="points"><mxPoint x="1685" y="262"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="leg2-lbl" value="Classify pipeline" style="text;html=1;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1695" y="255" width="140" height="16" as="geometry" />
+        </mxCell>
+
+        <mxCell id="leg3" value="" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#8e24aa;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry x="1635" y="284" width="50" height="10" as="geometry"><Array as="points"><mxPoint x="1685" y="284"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="leg3-lbl" value="Embeddings pipeline" style="text;html=1;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1695" y="277" width="140" height="16" as="geometry" />
+        </mxCell>
+
+        <mxCell id="leg4" value="" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#283593;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry x="1635" y="306" width="50" height="10" as="geometry"><Array as="points"><mxPoint x="1685" y="306"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="leg4-lbl" value="Search pipeline" style="text;html=1;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1695" y="299" width="140" height="16" as="geometry" />
+        </mxCell>
+
+        <mxCell id="leg5" value="" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#7b1fa2;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry x="1635" y="328" width="50" height="10" as="geometry"><Array as="points"><mxPoint x="1685" y="328"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="leg5-lbl" value="Report / Export pipeline" style="text;html=1;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1695" y="321" width="140" height="16" as="geometry" />
+        </mxCell>
+
+        <mxCell id="leg6" value="" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#2196f3;strokeWidth=2;startArrow=block;startFill=1;endArrow=block;endFill=1;" edge="1" parent="1">
+          <mxGeometry x="1635" y="350" width="50" height="10" as="geometry"><Array as="points"><mxPoint x="1685" y="350"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="leg6-lbl" value="Bidirectional (Ollama API)" style="text;html=1;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1695" y="343" width="140" height="16" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
